@@ -6,7 +6,7 @@ ADB Deck is a Windows app for managing Android and Android TV devices with Googl
 
 Get the latest installer from [Releases](https://github.com/ZainAjam/ADBDeck-releases/releases/latest). It installs for the current user; ADB Deck Relay is an optional component.
 
-The installer is not code-signed, so Windows may warn about it, and Windows 11 Smart App Control will block it.
+The installer is signed with a self-signed certificate (publisher "Zain Ajam"), so Windows still shows an unknown-publisher warning, and Windows 11 Smart App Control will block it.
 
 ## Requirements
 
@@ -19,6 +19,7 @@ The installer is not code-signed, so Windows may warn about it, and Windows 11 S
 - Install APKs, push and pull files, run adb commands and device scripts
 - Command templates with fill-in values, and quick-action buttons
 - Screen mirroring (with scrcpy, installed separately)
+- **Monitor app updates**: watch a GitHub repository's releases and install newer APKs on chosen devices on a schedule. **ADB Deck Updater**, a taskbar app, runs the schedules even when ADB Deck is closed
 - Back up and restore your settings, choosing what to include
 - **ADB Deck Relay**, a tray app for a PC at another site: pair it with a one-time PIN, no VPN needed
 
